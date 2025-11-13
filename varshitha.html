@@ -1,0 +1,866 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset=UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Thanuja Kostu | Portfolio</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+padding:0;
+margin:0;
+}
+body{
+background-image: url('image5.jpg');
+background-size: cover;
+background-attachment: fixed;
+background-position: center;
+ opacity:3.0;
+  font-family: "Poppins", sans-serif;
+  font-style: normal;
+}
+html{
+scroll-behavior:smooth;
+}
+a{
+text-decoration:none;
+color: black;
+transition: all 0.3s ease;
+}
+a:hover{
+color: darkorange;
+text-decoration: underline;
+text-underline-offset: 10px;
+text-decoration-color: darkorange;
+}
+.navbar{
+display: flex;
+align-items:center;
+height: 70px;
+padding: 0px 100px;
+}
+.logo{
+width: 50%;
+font-size: 30px;
+font-weight: 600;
+color: darkorange;
+}
+.menu-bar{
+width: 60%;
+list-style: none;
+display: flex;
+justify-content: space-around;
+}
+.menu-bar li{
+font-size: 20px;
+}
+.navbar-menu{
+display: none;
+}
+.sec2,.sec3,.sec4,.sec6{
+position: relative;
+}
+.arrow {
+position: absolute;
+right: 30px;
+bottom: 0;
+}
+.arrow2{
+transform: rotate(180deg);
+bottom: 50px;
+}
+.arrow img{
+width: 40px;
+}
+.sec1{
+display: flex;
+height: 100vh;
+align-items: center;
+gap:60px;
+}
+.sec-1-1{
+margin-left:100px;
+}
+.sec-1-1 img{
+width:350px;
+height:350px;
+border-radius:50%;
+}
+.sec-1-2{
+display: flex;
+flex-direction: column;
+gap: 15px;
+}
+.sec-1-2-1{
+font-weight: 600;
+
+}
+h1{
+font-size: 50px;
+color: darkorange;
+}
+.sec-1-2-1{
+font-weight: 600;
+font-size: 22px;
+}
+p{
+font-size: 18px;
+width: 90%;
+}
+.btns{
+display:flex;
+gap:20px;
+}
+.btns >:nth-child(1){
+padding: 10px 20px;
+background-color: transparent;
+border-radius: 20px;
+font-size: 15px;
+font-weight: 600;
+border: 2px solid black;
+cursor: pointer;
+transition: all 0.3s ease;
+}
+.btns >:nth-child(1):hover{
+background-color: black;
+color: white;
+}
+.btns >:nth-child(2){
+padding: 10px 20px;
+background-color: transparent;
+border-radius: 20px;
+font-size: 15px;
+font-weight: 600;
+border: 2px solid black;
+cursor: pointer;
+transition: all 0.3s ease;
+}
+.btns >:nth-child(2):hover{
+background-color: black;
+color: white;
+}
+.social img{
+width: 30px;
+transition: all 0.3s ease;
+cursor: pointer;
+}
+.social img:hover{
+transform: scale(0.9);
+}
+@media(max-width:1024px){
+.sec1{
+flex-direction: column;
+height:90%;
+margin-bottom: 30px;
+padding-bottom: 80px;
+}
+p{
+text-align:center;
+width: 70%;
+}
+.sec-1-1{
+margin-left:0px;
+}
+.sec-1-1 img{
+width: 250px;
+height: 250px;
+}
+.sec-1-2{
+align-items: center;
+padding-bottom:40px;
+}
+}
+@media(max-width:767px){
+.sec1{
+flex-direction: column;
+}
+h1{
+font-size: 40px;
+}
+p{
+text-align:center;
+}
+.sec-1-1{
+margin-top: 50px;
+}
+.sec-1-1 img{
+width: 300px;
+height: 300px;
+}
+.sec-1-2{
+align-items: center;
+}
+}
+@media(max-width:1024px){
+.arrow{
+display:none;
+}
+.navbar{
+display: none;
+}
+.navbar-menu{
+display: flex;
+}
+.hamburger {
+backgroung-color: white;
+box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+position: fixed;
+right: 30px;
+top: 20px;
+z-index: 100;
+}
+.hamburger i{
+font-size:35px;
+padding: 5px;
+}
+.navbar-menu .logo{
+margin-top: 20px;
+padding-left: 30px;
+}
+.navbar-menu .menu-bar{
+display: flex;
+flex-direction: column;
+background-color: darkorange;
+position: fixed;
+right: 0;
+top: 70px;
+padding; 20px;
+gap: 2px;
+margin-right: -700px;
+border-radius: 20px;
+transition: all 0.3s ease;
+}
+.navbar-menu .menu-bar.show{
+margin-right: 0px;
+}
+.navbar-menu .menu-bar li a{
+display:block;
+background-color:white;
+border-radius: 5px;
+padding: 10px;
+font-weight: 550;
+}
+}
+@media(max-width:767px){
+.logo{
+text-wrap: nowrap;
+}
+.navbar-menu .logo{
+margin-top: 25px;
+font-size: 25px;
+padding-left: 10px;
+}
+}
+.sec2{
+padding-top: 100px;
+height: 80vh;
+display: flex;
+flex-direction: column;
+align-items: center;
+gap: 5px;
+}
+.sec-2-1{
+display: flex;
+flex-direction: column;
+align-items: center;
+}
+.sec-2-1>:nth child(1){
+font-weight: 600;
+}
+.sec-2-2{
+margin-top: 150px;
+padding-bottom: 150px;
+display: flex;
+align-items: center;
+gap:60px;
+}
+.sec-2-2-1{
+margin-left: 150px;
+}
+.sec-2-2-1 img{
+width: 280px;
+height: 280px;
+border-radius: 50%;
+}
+.sec-2-2-2-1{
+display: flex;
+gap: 50px;
+}
+.sec-2-2-2{
+display: flex;
+flex-direction: column;
+gap: 30px;
+}
+.box{
+display: flex;
+flex-direction: column;
+align-items: center;
+border: 2px solid black;
+width: 300px;
+padding: 20px;
+border-radius: 20px;
+gap: 5px;
+}
+.box img{
+width: 35px;
+}
+.box>:nthchild(2){
+font-size: 20px;
+font-weight: 600;
+}
+.box>:nthchild(3),
+.box>:nthchild(4){
+font-size: 17px;
+}
+.p1{
+width: 80%;
+}
+@media (max-width: 1024px){
+.sec2{
+height: 90%;
+}
+.sec-2-2{
+margin-top: 50px;
+flex-direction: column;
+padding-top:50px;
+}
+.sec-2-2-1{
+margin-left: 0px;
+}
+.sec-2-2-2{
+align-items: center;
+}
+}
+@media (max-width: 767px){
+.sec2{
+height: 100%;
+}
+.sec-2-2{
+margin-top: 50px;
+flex-direction: column;
+}
+.sec-2-2-1{
+margin-left: 0px;
+
+.sec-2-2-1 img{
+width: 250px;
+height: 250px;
+}
+}
+.sec-2-2-2{
+align-items: center;
+}
+.sec-2-2-2-1{
+flex-direction: column;
+}
+}
+.sec3{
+display: flex;
+flex-direction: column;
+align-items: center;
+height: 80vh;
+padding-top: 100px;
+gap: 150px;
+padding-bottom:5px;
+
+}
+.sec-3-1{
+display: flex;
+flex-direction: column;
+align-items: center;
+}
+.sec-3-2{
+display: flex;
+gap: 50px;
+}
+.box-2{
+width:400px;
+border:2px solid black;
+display: flex;
+flex-direction: column;
+align-items: center;
+padding: 20px;
+border-radius: 15px;
+gap: 15px;
+}
+.box-2>:nth-child(1){
+font-size:24px;
+font-weight: 600;
+}
+.skills{
+display: grid;
+grid-template-columns: auto auto;
+gap: 40px;
+}
+.skills-1{
+display: flex;
+align-items: start;
+gap: 10px;
+}
+.skills-1 img{
+width:25px;
+height:25px;
+
+}
+.skills-1-2{
+display: flex;
+flex-direction: column;
+}
+.skills-1-2>:nth-child(1){
+font-size:18px;
+font-weight: 550;
+}
+@media(max-width: 1024px){
+.sec3{
+padding-bottom:150px;
+
+height:100%;
+}
+.sec-3-2{
+flex-direction: column;
+}
+.box-2{
+width:500px;
+gap: 15px;
+}
+.box-2>:nth-child(1){
+font-size:28px;
+
+}
+.skills{
+gap: 50px;
+}
+.skills-1{
+gap: 15px;
+}
+.skills-1 img{
+width:35px;
+height:35px;
+}
+.skills-1-2>:nth-child(1){
+font-size:23px;
+}
+}
+@media(max-width: 767px){
+.sec3{
+padding-top:0%;
+padding-bottom:0%;
+}
+.sec-3-2{
+flex-direction: column;
+padding-bottom:100px;
+}
+.box-2{
+width:300px;
+gap: 25px;
+}
+.box-2>:nth-child(1){
+font-size:18px;
+
+}
+.skills{
+gap: 25px;
+}
+.skills-1{
+gap: 10px;
+}
+.skills-1 img{
+width:30px;
+height:30px;
+}
+.skills-1-2>:nth-child(1){
+font-size:18px;
+}
+}
+.sec4{
+display:flex;
+flex-direction:column;
+align-items:center;
+height:90vh;
+gap:70px;
+padding-top: 100px;
+}
+.sec-4-1{
+display:flex;
+flex-direction:column;
+align-items:center;
+}
+.sec-4-1>:nth-child(1){
+font-weight:600;
+}
+.sec-4-2{
+display:flex;
+gap: 50px;
+}
+.box3{
+width:350px;
+border:2px solid black;
+display:flex;
+flex-direction:column;
+align-items:center;
+border-radius:15px;
+padding: 20px;
+gap: 15px;
+}
+.box3 img{
+width:300px;
+border-radius:15px;
+box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+}
+.box-3-2{
+display:flex;
+flex-direction:column;
+align-items:center;
+gap: 15px;
+}
+.box-3-2>:nth-child(1)
+{
+font-size:22px;
+font-weight:600;
+}
+@media(max-width:1024px){
+.sec4{
+height:100%;
+}
+.sec-4-2{
+flex-direction:column;
+padding-bottom:100px;
+}
+.box3{
+width:500px;
+gap:20px;
+}
+.box3 img{
+width:400px;
+
+}
+
+.box-3-2>:nth-child(1)
+{
+font-size:30px;
+font-weight:600;
+}
+}
+@media(max-width:767px){
+.sec4{
+padding-top:0%;
+}
+padding-bottom:0%;
+}
+.box3{
+width:300px;
+gap:15px;
+
+}
+.box3 img{
+width:250px;
+
+}
+
+.box-3-2>:nth-child(1)
+{
+font-size:20px;
+}
+}
+.sec5{
+height: 80vh;
+display:flex;
+flex-direction:column;
+align-items:center;
+gap:-200px;
+padding-top:250px;
+justify-content:end;
+}
+.sec-5-1{
+display:flex;
+flex-direction:column;
+align-items:center;
+}
+.sec-5-1 > :nth-child(1){
+font-weight:600;
+}
+.sec-5-2{
+display:flex;
+flex-direction:column;
+align-items:center;
+margin-bottom:100px;
+}
+.a1 {
+display: flex;
+align-items:center;
+gap: 10px;
+}
+.a2 {
+display: flex;
+align-items:center;
+gap: 10px;
+}
+.a1 img{
+width:30px;
+}
+.a2 img{
+width:30px;
+}
+.a1 span,.a2 span{
+font-weight: 600;
+}
+
+@media(max-width:767px){
+.sec-5-2{
+padding:20px;
+}
+}
+.sec6{
+display:flex;
+flex-direction:column;
+align-items:center;
+margin-top:150px;
+gap: 2px;
+padding-top:250px;
+padding-bottom:2px;
+height: 80%;
+}
+.sec6>:nth-child(2){
+margin-top:100px;
+margin-bottom:30px;
+font-weight: 600;
+font-size:14px;
+}
+@media(max-width:767px){
+.sec6{
+margin-top:-150px;
+height:50%;
+}
+.sec6>:nth-child(1){
+gap:20px;
+display: grid;
+grid-template-columns: auto auto;
+text-align: center;
+}
+.sec6>:nth-child(2){
+font-size:10px;
+}
+}
+</style>
+</head>
+<body>
+
+<nav class="navbar" id="navbar">
+<div class="logo">Thanuja Kostu</div>
+<ul class="menu-bar">
+<li><a href="#about">About</a></li>
+<li><a href="#experience">Experience</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#footer">Contact</a></li>
+</ul>
+</nav>
+<nav class="navbar-menu">
+<div class="logo">Thanuja Kostu</div>
+<div class="hamburger"><i class="fa-solid fa-bars"></i></div>
+<ul class="menu-bar">
+<li><a href="#about">About</a></li>
+<li><a href="#experience">Experience</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#footer">Contact</a></li>
+</ul>
+</nav>
+<section class="sec1">
+<a class="arrow" href="#about"><img src="drop.png"></a>
+<div class="sec-1-1"><img src="thanuja.png"></div>
+<div class="sec-1-2">
+<span class="sec-1-2-1">Hello,I'm</span>
+<h1>Thanuja Kostu</h1>
+<span class="sec-1-2-1">Python Developer</span>
+<p>A Python developer is a skilled programmer who uses Python to build web applications, automate tasks, analyze data, and develop software solutions. They work with frameworks like Django or Flask, and often integrate databases and APIs. Python developers focus on writing clean, efficient, and scalable code to create innovative and reliable systems.
+</p>
+<div class="btns">
+<a href="thanuja6.pdf" download="resume.pdf"<button>Resume</button></a>
+<button  onclick="window.location.href='tel:+918328164041'">Contact Info</button>
+</div>
+<div class="social">
+<a href="https://www.linkedin.com/in/thanuja-kostu-aaa6a0326"><img src="linkedin.jpeg"></a>
+<a href="tel:+918328164041">
+<img src="phone.jpeg"></a>
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=savalapurampravalika383@gmail.com"><img src="email.jpeg" alt="email"></a>
+<a href="https://www.instagram.com/nameispravaliee" target="_blank">
+<img src="insta.jpeg"></a>
+</div>
+</div>
+</section>
+<section class="sec2" id="about">
+<a class="arrow" href="#experience"><img src="drop.png"></a>
+<div class="sec-2-1">
+<span>Get To Know More</span>
+<h1>About Me</h1>
+</div>
+<div class="sec-2-2">
+<div class="sec-2-2-1">
+<img src="thanuja.png">
+</div>
+<div class="sec-2-2-2">
+<div class="sec-2-2-2-1">
+<div class="box">
+<img src="exp.jpeg" alt="">
+<span>Experience</span>
+<span>2+ Years</span>
+<span>Python Developer</span>
+</div>
+<div class="box">
+<img src="education.jpeg" alt="">
+<span>Education</span>
+<span>B.Tech AI&ML</span>
+<span>M.Tech AI&ML</span>
+</div>
+</div>
+<p class="p1">A Python developer is a skilled programmer who uses Python to build web applications, automate tasks, analyze data, and develop software solutions. They work with frameworks like Django or Flask, and often integrate databases and APIs. Python developers focus on writing clean, efficient, and scalable code to create innovative and reliable systems.</p>
+</div>
+</div>
+</section>
+<section class="sec3" id="experience">
+<a  class="arrow" href="#projects"><img src="drop.png"></a>
+<div class="sec-3-1">
+<span>Explore My</span>
+<h1>Experience</h1>
+</div>
+<div class="sec-3-2">
+<div class="box-2">
+<span>Frontend Development</span>
+<div class="skills">
+
+<div class="skills-1">
+<img src="right.jpeg"alt="">
+<div class="skills-1-2">
+<span>HTML</span>
+<span>Basic</span>
+</div>
+</div>
+<div class="skills-1">
+<img src="right.jpeg"alt="">
+<div class="skills-1-2">
+<span>CSS</span>
+<span>basic</span>
+</div>
+</div>
+<div class="skills-1">
+<img src="right.jpeg"alt="">
+<div class="skills-1-2">
+<span>Javascript</span>
+<span>Basic</span>
+</div>
+</div>
+<div class="skills-1">
+<img src="right.jpeg"alt="">
+<div class="skills-1-2">
+<span>Type Script</span>
+<span>Basic</span>
+</div>
+</div>
+</div>
+</div>
+<div class="box-2">
+<span>Backend-Development</span>
+<div class="skills">
+<div class="skills-1">
+<img src="right.jpeg"alt="">
+<div class="skills-1-2">
+<span>Python</span>
+<span>Intermediate</span>
+</div>
+
+</div>
+<div class="skills-1">
+<img src="right.jpeg"alt="">
+<div class="skills-1-2">
+<span>C-Language</span>
+<span>Intermediate</span>
+</div>
+</div>
+<div class="skills-1">
+<img src="right.jpeg"alt="">
+<div class="skills-1-2">
+<span>SQL</span>
+<span>Intermediate</span>
+</div>
+</div>
+<div class="skills-1">
+<img src="right.jpeg"alt="">
+<div class="skills-1-2">
+<span>DBMS</span>
+<span>Intermediate</span>
+</div>
+</div>
+
+
+</div>
+</div>
+</div>
+</section>
+<section class ="sec4" id="projects">
+<a  class="arrow" href="#footer"><img src="drop.png"></a>
+<div class="sec-4-1">
+<span>Browse My Recent</span>
+<h1>Projects</h1>
+</div>
+<div class ="sec-4-2">
+<div class="box3">
+<img src="image1.jpeg" alt="">
+<div class="box-3-2">
+<span>Data Visualization using Data Science</span>
+<div class="btns">
+<button>Live demo</button>
+<button>Github</button>
+</div>
+</div>
+</div>
+<div class="box3">
+<img src="smart.jpeg" alt="">
+<div class="box-3-2">
+<span>Smart attendance system</span>
+<div class="btns">
+<button>Live demo</button>
+<button>Github</button>
+</div>
+</div>
+</div>
+<div class="box3">
+<img src="Home1.jpeg" alt="">
+<div class="box-3-2">
+<span>portfolio resume website</span>
+<div class="btns">
+<button>Live demo</button>
+<button>Github</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="sec5">
+<div class="sec-5-1">
+<span>Get in Touch</span>
+<h1>Contact Me</h1>
+</div>
+<div class="sec-5-2">
+<a class="a1" href="https://mail.google.com/mail/?view=cm&fs=1&to=savalapurampravalika383@gmail.com"><img src="email.jpeg" alt=""><span>example@gmail.com</span></a><a class="a2" href="https://www.linkedin.com/in/thanuja-kostu-aaa6a0326"><img src="linkedin.jpeg" alt=""><span>Linkedin</span></a>
+</div>
+</section>
+<section class="sec6" id="footer">
+
+<ul class="menu-bar">
+<li><a href="#about">About</a></li>
+<li><a href="#experience">Experience</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+<span>copyright &#169; 2025 Thanuja kostu.All Rights Reserved</span>
+<a class="arrow arrow2" href="#navbar"><img src="drop.png"></a>
+</section>
+
+<script>
+const hamburger=document.querySelector(".hamburger");
+const menu_bar=document.querySelector(".navbar-menu .menu-bar");
+hamburger.addEventListener("click",()=>{menu_bar.classList.toggle("show");
+});
+</script>
+</body>
+</html>
